@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Aggiornamento automatico settimanale (Tavily + Gemini)",
   "tools": [
     {
@@ -10,8 +10,8 @@
       "category": "Chat e assistenti",
       "free": true,
       "desc": "Chat AI di DuckDuckGo con più modelli (Claude Haiku, GPT mini, Mistral, Gemma). Non serve nessun account e le conversazioni restano anonime.",
-      "price": "Gratis, senza account",
-      "verified": "2026-10-05"
+      "price": "Plus 9,99 $/mese · Pro 19,99 $/mese",
+      "verified": "2026-11-30"
     },
     {
       "id": "chatgpt-guest",
@@ -410,8 +410,8 @@
       "category": "Grafica e design",
       "free": false,
       "desc": "Foto prodotto per e-commerce: scontorno, sfondi generati, ombre e modifica in serie.",
-      "price": "Pro da 12,99 $/mese · Max da 34,99 $/mese",
-      "verified": "2026-10-12"
+      "price": "Pro 12,99 $/mese · Max 34,99 $/mese · Ultra 99 $/mese",
+      "verified": "2026-11-30"
     },
     {
       "id": "topaz",
@@ -420,8 +420,8 @@
       "category": "Immagini",
       "free": false,
       "desc": "Ingrandimento, riduzione del rumore e nitidezza di foto e video con l’AI, anche in locale.",
-      "price": "Gigapixel 19 $/mese · Photo 39 $/mese · Video 59 $/mese",
-      "verified": "2026-10-12"
+      "price": "Gigapixel 29 $/mese · Photo 39 $/mese · Video 59 $/mese",
+      "verified": "2026-11-30"
     },
     {
       "id": "magnific",
@@ -605,7 +605,8 @@
     }
   ],
   "changelog": [
-    "Mistral Le Chat: aggiornato (https://mistral.ai/products/vibe)",
-    "Pika: aggiornato (https://academy.techpresso.co/reviews/is-pika-worth-it)"
+    "Duck.ai: aggiornato (https://www.patharoundtheworld.com/duck-ai-review)",
+    "Photoroom: aggiornato (https://costbench.com/software/ai-design-tools/photoroom)",
+    "Topaz Labs: aggiornato (https://comparedge.com/tools/topaz-ai/pricing)"
   ]
 }
