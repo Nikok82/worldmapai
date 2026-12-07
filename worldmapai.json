@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "Aggiornamento automatico settimanale (Tavily + Gemini)",
   "tools": [
     {
@@ -28,10 +28,10 @@
       "name": "Microsoft Copilot",
       "url": "https://copilot.microsoft.com",
       "category": "Chat e assistenti",
-      "free": true,
-      "desc": "Assistente con ricerca web integrata. Da browser desktop funziona senza account per un numero limitato di messaggi.",
-      "price": "Gratis, senza account (limitato)",
-      "verified": "2026-10-05"
+      "free": false,
+      "desc": "Assistente AI di Microsoft con ricerca web integrata per testi e risposte riassunte. Richiede l'accesso con un account Microsoft gratuito per chattare.",
+      "price": "Gratis con account Microsoft",
+      "verified": "2026-12-07"
     },
     {
       "id": "perplexity-free",
@@ -230,8 +230,8 @@
       "category": "Video",
       "free": false,
       "desc": "Video aziendali e formativi con avatar AI in oltre 140 lingue.",
-      "price": "Starter 29 $/mese (18 $ annuale) · Pro 89 $/mese (64 $ annuale)",
-      "verified": "2026-11-16"
+      "price": "Starter 19 $/mese (14 $ annuale) · Pro 89 $/mese (59 $ annuale)",
+      "verified": "2026-12-07"
     },
     {
       "id": "descript",
@@ -430,8 +430,8 @@
       "category": "Immagini",
       "free": false,
       "desc": "Upscaler “creativo” che aggiunge dettagli realistici alle immagini ingrandite.",
-      "price": "Premium 20 $/mese · Premium+ 45 $/mese · Pro 280 $/mese",
-      "verified": "2026-10-12"
+      "price": "Premium 20 $/mese · Premium+ 45 $/mese · Pro da 110 $/mese (o 280 $/mese)",
+      "verified": "2026-12-07"
     },
     {
       "id": "jasper",
@@ -605,8 +605,8 @@
     }
   ],
   "changelog": [
-    "Duck.ai: aggiornato (https://www.patharoundtheworld.com/duck-ai-review)",
-    "Photoroom: aggiornato (https://costbench.com/software/ai-design-tools/photoroom)",
-    "Topaz Labs: aggiornato (https://comparedge.com/tools/topaz-ai/pricing)"
+    "Microsoft Copilot: aggiornato (https://www.olabiba.com/blog/copilot-without-account)",
+    "Synthesia: aggiornato (https://aibusinessweekly.net/p/synthesia-pricing)",
+    "Magnific: aggiornato (https://www.zemith.com/en/learn/magnific-pricing)"
   ]
 }
